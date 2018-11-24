@@ -7,3 +7,7 @@ una lista doblemente enlazada, es una estructura de datos que consiste en un con
 
 El patrón Singleton o instancia única es un patrón de diseño que permite restringir la creación de objetos pertenecientes a una clase o el valor de un tipo a un único objeto. Su intención consiste en garantizar que una clase solo tenga una instancia y proporcionar un punto de acceso global a ella. El patrón singleton se implementa creando en nuestra clase un método que crea una instancia del objeto solo si todavía no existe alguna. Para asegurar que la clase no puede ser instanciada nuevamente se regula el alcance del constructor (con modificadores de acceso como protegido o privado).
 
+#Algoritmos 
+
+#RAID 5
+![](http://www.ingens-networks.com/image.php?picture=2012%2f4%2fRaid5.png)
