@@ -10,4 +10,7 @@ El patrón Singleton o instancia única es un patrón de diseño que permite res
 # Algoritmos 
 
 # RAID 5
+
+Raid 5 utiliza con tres o más discos sólidos, en los cuales se van guardando los datos (divididos en bloques) de formar alternativa en los discos, con el fin de prevenir un error en uno de los discos y así los datos se salven gracias, a que se almaceno los demás datos en otros discos. (continuar)
+
 ![](http://www.ingens-networks.com/image.php?picture=2012%2f4%2fRaid5.png)
