@@ -11,6 +11,8 @@ El patrón Singleton o instancia única es un patrón de diseño que permite res
 
 # RAID 5
 
-Raid 5 utiliza con tres o más discos sólidos, en los cuales se van guardando los datos (divididos en bloques) de formar alternativa en los discos, con el fin de prevenir un error en uno de los discos y así los datos se salven gracias, a que se almaceno los demás datos en otros discos. (continuar)
+Raid 5 utiliza con tres o más discos sólidos, en los cuales se van guardando los datos (divididos en bloques) de formar alternativa en los discos, con el fin de prevenir un error en uno de los discos y así los datos se salven gracias, a que se almaceno los demás datos en otros discos. La distribución de los datos se realiza por medio de una “distribución de paridad”, el raid genera un bloque de paridad, el cual nos permite reconstruir la información; a diferencia de otros sistemas Raid 5 no almacén todos los bloques de paridad en un solo disco, este lo distribuye entre todos los discos.
+La paridad es calcula matemáticamente con los bloques de los discos utilizados, la paridad toma bloques de forma escalonada (“Bloque de paridad distribuida”), cuando los datos de un bloque son modificas se recalcula la paridad (con el fin de prevenir errores).
+Raid 5 cuenta con un sistema de prevención de errores, detectando si un disco “muere”, para advertir al SO que uno de sus discos debe ser remplazado, el sistema seguirá trabajando sin problemas, pero bajar su rendimiento, hasta realizar el intercambio de discos, con la excepción que si dos de sus discos fallan puede provocar el “fin” de todos los datos.
 
 ![](http://www.ingens-networks.com/image.php?picture=2012%2f4%2fRaid5.png)
